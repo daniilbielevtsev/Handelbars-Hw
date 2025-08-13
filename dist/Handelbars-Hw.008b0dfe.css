@@ -1,0 +1,106 @@
+body {
+  color: #afb1b8;
+  font-family: Roboto, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.logo {
+  letter-spacing: .03em;
+  color: #2196f3;
+  font-family: Raleway, sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.contakts__photo {
+  fill: #757575;
+  transition-property: fill;
+  transition-duration: .25s;
+  transition-timing-function: cubic-bezier(.4, 0, .2, 1);
+}
+
+.button {
+  color: #fff;
+  background-color: #2196f3;
+  border-radius: 4px;
+  padding: 10px 32px;
+  transition: all .25s cubic-bezier(.4, 0, .2, 1);
+  transform: scale(1);
+  box-shadow: 0 4px 4px #00000026;
+}
+
+.section__titel {
+  letter-spacing: .03em;
+  text-align: center;
+  color: #212121;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  border: 0;
+  outline: 0;
+  font-family: inherit;
+}
+
+input {
+  border: 0;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  background-color: #0000;
+}
+
+textarea {
+  border: 0;
+  outline: none;
+}
+
+body {
+  overflow: scroll;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+button:focus, button:active {
+  box-shadow: none;
+  outline: none;
+}
+
+a, button, div {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+  outline: none;
+}
+/*# sourceMappingURL=Handelbars-Hw.008b0dfe.css.map */

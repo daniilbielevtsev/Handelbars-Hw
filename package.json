@@ -1,0 +1,20 @@
+{
+  "name": "handelbars-hw",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "parcel src/index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Handelbars homework",
+  "devDependencies": {
+    "@parcel/transformer-inline-string": "^2.15.4",
+    "parcel": "^2.15.4"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.8"
+  }
+}

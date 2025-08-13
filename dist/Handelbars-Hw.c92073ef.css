@@ -1,0 +1,54 @@
+body {
+  color: #4a3f35;
+  background-color: #fdf7f0;
+  max-width: 1200px;
+  margin: 0;
+  padding: 20px;
+  font-family: Segoe UI, sans-serif;
+}
+
+.product-list {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+}
+
+.product-item {
+  background-color: #fffaf3;
+  border: 1px solid tan;
+  border-radius: 12px;
+  padding: 16px;
+  transition: transform .2s, box-shadow .2s;
+  box-shadow: 0 4px 8px #4a3f351a;
+}
+
+.product-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px #4a3f3533;
+}
+
+.product-item .name {
+  color: #5c4433;
+  margin-bottom: 8px;
+  font-size: 1.4rem;
+}
+
+.product-item .price {
+  color: #8b6b4d;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.product-item .description {
+  color: #6e5a47;
+  font-size: .95rem;
+  line-height: 1.4;
+}
+
+.product-photo {
+  width: 230px;
+  margin: 0 auto;
+}
+/*# sourceMappingURL=Handelbars-Hw.c92073ef.css.map */
